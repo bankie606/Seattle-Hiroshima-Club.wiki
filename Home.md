@@ -2,7 +2,8 @@ _**Welcome to the Seattle-Hiroshima-Club Client Staging Area!**_
 
 **Client**
   
-Seattle Hiroshima Club
+Seattle Hiroshima Club  
+
 _Contact Name:_ Linda Ishii (lishii23@hotmail.com)  
 
 **Development Staging Server  **
