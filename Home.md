@@ -13,9 +13,9 @@ http://seattle-hc.frcrescioni.net
 
 Shelah Blando (shelah324@gmail.com)  
 
-Nico Busbin (nicomoving@gmail.com)  
+Nico Busbin, Project Manager (nicomoving@gmail.com)  
 
-Frankie Crescioni (frcrescioni@gmail.com)  
+Frankie Crescioni, Lead Developer (frcrescioni@gmail.com)  
 
 Andy Meyers (andy.meyers33@gmail.com)  
 
