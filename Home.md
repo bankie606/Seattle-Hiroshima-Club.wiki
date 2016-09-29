@@ -1,4 +1,4 @@
-_Welcome to the Seattle-Hiroshima-Club wiki!_
+_**Welcome to the Seattle-Hiroshima-Club wiki!**_
 
 **Client**  
 
