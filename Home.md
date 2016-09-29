@@ -7,7 +7,7 @@ Seattle Hiroshima Club
 
 _Contact Name:_ Linda Ishii (lishii23@hotmail.com)  
 
-**Development Staging Server  **
+**Development Staging Server**  
 
 http://seattle-hc.frcrescioni.net  
 
