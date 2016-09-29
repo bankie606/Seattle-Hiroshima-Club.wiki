@@ -1,7 +1,8 @@
 _Welcome to the Seattle-Hiroshima-Club wiki!_
 
 
-**Team Members:**
+**Team Members:**  
+
 Shelah Blando (shelah324@gmail.com)  
 
 Nico Busbin (nicomoving@gmail.com)  
