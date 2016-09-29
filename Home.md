@@ -1,6 +1,7 @@
 _**Welcome to the Seattle-Hiroshima-Club Client Staging Area!**_
 
-**Client**
+**Client**  
+
   
 Seattle Hiroshima Club  
 
