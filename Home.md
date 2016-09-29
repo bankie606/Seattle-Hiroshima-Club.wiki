@@ -1,5 +1,13 @@
 _Welcome to the Seattle-Hiroshima-Club wiki!_
 
+**Client**  
+
+_Name:_ Linda Ishii (lishii23@hotmail.com)  
+
+Development Staging Server  
+
+http://seattle-hc.frcrescioni.net  
+
 
 **Team Members:**  
 
