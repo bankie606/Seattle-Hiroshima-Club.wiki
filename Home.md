@@ -1,4 +1,4 @@
-# **Welcome to the Seattle-Hiroshima-Club Client Staging Area!**
+# **Welcome to the Seattle Hiroshima Club Client Staging Area!**
 
 ### **Client**  
 
