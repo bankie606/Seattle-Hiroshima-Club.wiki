@@ -31,9 +31,9 @@ Milo Sherman (Need Milo's email)
 
 10/07/16:
 
-* Project Proposal
+* [Project Proposal](https://docs.google.com/document/d/1TBVn77hmholMYR3NKZFMWFMrW6naPOd2-X-RQ4ynXIg/edit?ts=57f4742c)
 
-* Project Schedule
+* [Project Schedule](https://docs.google.com/document/d/1JMVpDcJfu4g6A6wowBbTzG_tjX_uM3-dVHmgcmal00s/edit?ts=57f47478)
 
 10/13/16:
 
