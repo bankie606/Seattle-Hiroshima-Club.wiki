@@ -28,6 +28,5 @@ Milo Sherman (Need Milo's email)
 
 ***
 **Client Interview**  
-https://docs.google.com/a/seattlecentral.edu/document/d/1SnyhuHCQa-2ylpz-hUDx-xJiOs2U04N4t9MxvQvloAI/edit?usp=sharing
-
+[Well Organized Google Doc](https://docs.google.com/a/seattlecentral.edu/document/d/1SnyhuHCQa-2ylpz-hUDx-xJiOs2U04N4t9MxvQvloAI/edit?usp=sharing)
 
