@@ -1,18 +1,13 @@
-_**Welcome to the Seattle-Hiroshima-Club Client Staging Area!**_
+## **Welcome to the Seattle-Hiroshima-Club Client Staging Area!**
 
-**Client**  
+### **Client**  
 
   
 Seattle Hiroshima Club  
 
 _Contact Name:_ Linda Ishii (lishii23@hotmail.com)  
 
-**Development Staging Server**  
-
-http://seattle-hc.frcrescioni.net  
-
-
-**Team Members:**  
+### **Team Members:**  
 
 Shelah Blando (shelah324@gmail.com)  
 
@@ -22,11 +17,52 @@ Frankie Crescioni, Lead Developer (frcrescioni@gmail.com)
 
 Andy Meyers (andy.meyers33@gmail.com)  
 
-
 Milo Sherman (Need Milo's email)  
 
 
 ***
-**Client Interview**  
-[Well Organized Google Doc](https://docs.google.com/a/seattlecentral.edu/document/d/1SnyhuHCQa-2ylpz-hUDx-xJiOs2U04N4t9MxvQvloAI/edit?usp=sharing)
+### Schedule & Deliverables
 
+09/30/16:
+
+* [Client Survey](https://docs.google.com/a/seattlecentral.edu/document/d/1SnyhuHCQa-2ylpz-hUDx-xJiOs2U04N4t9MxvQvloAI/edit?usp=sharing)
+
+* [Development Staging Server](http://seattle-hc.frcrescioni.net)
+
+10/07/16:
+
+* Project Proposal
+
+* Project Schedule
+
+10/13/16:
+
+* Information Architecture
+
+* WordPress & GitHub Setup
+
+10/28/16:
+
+* Wireframes
+
+* WordPress Content & Menu System
+
+11/11/16:
+
+* Visual Design Studies
+
+* WordPress Prototype Theme Creation
+
+11/18/16:
+
+* Design Specifications
+
+* Visual Assets
+
+11/25/16:
+
+* Visual Design Implementation & Development
+
+12/16/16
+
+* Final Website & Handoff
