@@ -17,7 +17,7 @@ Frankie Crescioni, Lead Developer (frcrescioni@gmail.com)
 
 Andy Meyers (andy.meyers33@gmail.com)  
 
-Milo Sherman (Need Milo's email)  
+Milo Sherman (miiloe@ya.ru)  
 
 
 ***
