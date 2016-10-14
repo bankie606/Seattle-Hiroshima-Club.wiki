@@ -37,7 +37,7 @@ Milo Sherman (miiloe@ya.ru)
 
 10/13/16:
 
-* Information Architecture
+* [Information Architecture](https://docs.google.com/document/d/13yznVq40mDi9ER0oTYSWXpQ2BmegKhMtj3XyLZG2fhY/edit)
 
 * WordPress & GitHub Setup
 
