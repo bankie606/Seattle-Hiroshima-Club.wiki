@@ -39,13 +39,15 @@ Milo Sherman (miiloe@ya.ru)
 
 * [Information Architecture](https://docs.google.com/document/d/13yznVq40mDi9ER0oTYSWXpQ2BmegKhMtj3XyLZG2fhY/edit)
 
-* WordPress & GitHub Setup
+* [Development Staging Server](http://seattle-hc.frcrescioni.net)
 
 10/28/16:
 
 * Wireframes
+![Desktop Sub Page](https://lh3.google.com/u/0/d/0B7f2zDPMEibETmoyVkxraTFSbk0=w2858-h1472-k-iv1)
 
-* WordPress Content & Menu System
+
+* [Development Staging Server](http://seattle-hc.frcrescioni.net)
 
 11/11/16:
 
