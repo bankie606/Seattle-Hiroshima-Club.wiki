@@ -44,11 +44,10 @@ Milo Sherman (miiloe@ya.ru)
 10/28/16:
 
 * Wireframes
-[SHC Mobile Homepage Wireframe](http://seattle-hc.frcrescioni.net/Seattle-Hiroshima-Club/fl-16/images/SHCMOBILEHOME.psd.png)
 
-[SHC Mobile Subpage Wireframe](http://seattle-hc.frcrescioni.net/Seattle-Hiroshima-Club/fl-16/images/SHCMOBILESUB.psd.png)
+[Deaktop Wireframes](http://sdebdesigns.com/web210/SHC_WF_desktop.pdf)
 
-[SHC Mobile Mainpage Wireframe](http://seattle-hc.frcrescioni.net/Seattle-Hiroshima-Club/fl-16/images/SHCMOBILEMAIN.psd.png)
+
 * [Development Staging Server](http://seattle-hc.frcrescioni.net)
 
 11/11/16:
