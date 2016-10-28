@@ -42,12 +42,9 @@ Milo Sherman (miiloe@ya.ru)
 * [Development Staging Server](http://seattle-hc.frcrescioni.net)
 
 10/28/16:
+* [Desktop Wireframes](http://sdebdesigns.com/web210/SHC_WF_desktop.pdf)
 
-* 
-
-[Desktop Wireframes](http://sdebdesigns.com/web210/SHC_WF_desktop.pdf)
-
-[Mobile Wireframes](https://drive.google.com/file/d/0B7f2zDPMEibEdngzWHBuM3Q4NGc/view?usp=sharing)
+* [Mobile Wireframes](https://drive.google.com/file/d/0B7f2zDPMEibEdngzWHBuM3Q4NGc/view?usp=sharing)
 
 * [Wordpress Content and Menu System](http://seattle-hc.frcrescioni.net)
 
