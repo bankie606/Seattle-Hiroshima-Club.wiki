@@ -52,9 +52,10 @@ Milo Sherman (miiloe@ya.ru)
 
 * [Visual Design Studies](http://seattle-hc.frcrescioni.net/images/nicovisualdesign2.png)
 
-* [Visual Design Studies Pt. 2](http://seattle-hc.frcrescioni.net/images/nicovisualdesign.png)
 
-* WordPress Prototype Theme Creation
+
+* [WordPress Prototype Theme Creation](http://seattle-hc.frcrescioni.net)
+
 
 11/18/16:
 
