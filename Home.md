@@ -50,9 +50,9 @@ Milo Sherman (miiloe@ya.ru)
 
 11/11/16:
 
-* [Visual Design Studies](http://seattle-hc.frcrescioni.net/images/nicovisualdesign2.png)
+* [Visual Design Studies](https://drive.google.com/file/d/0B7f2zDPMEibERm12UjZpaktjNmc/view)
 
-
+* [Visual Design Studies Part 2](https://drive.google.com/file/d/0B7f2zDPMEibEUUdkdzhyd0Z3REk/view)
 
 * [WordPress Prototype Theme Creation](http://seattle-hc.frcrescioni.net)
 
