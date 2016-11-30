@@ -65,7 +65,7 @@ Milo Sherman (miiloe@ya.ru)
 
 11/25/16:
 
-* Visual Design Implementation & Development
+* [Visual Design Implementation & Development] (https://drive.google.com/file/d/0B7f2zDPMEibEbjRnYTVtVGNKeW8/view)
 
 12/16/16
 
