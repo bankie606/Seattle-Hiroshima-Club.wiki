@@ -69,4 +69,4 @@ Milo Sherman (miiloe@ya.ru)
 
 12/16/16
 
-* Final Website & Handoff
+* [Final Website & Handoff] (http://seahiro.org/)
